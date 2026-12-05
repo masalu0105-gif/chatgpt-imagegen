@@ -1,14 +1,14 @@
 # STATUS — chatgpt-imagegen
 
 <!-- AUTO:BEGIN 每週排程自動改寫，這個區塊內手改會被蓋掉 -->
-- 最後自動更新：2026-11-29
+- 最後自動更新：2026-12-06
 - 正本位置：C:\Users\User\chatgpt-imagegen（分支 main）
 - 最近 5 次提交：
+  - 2026-11-29 chore(status): weekly auto refresh 2026-11-29
   - 2026-11-22 chore(status): weekly auto refresh 2026-11-22
   - 2026-11-15 chore(status): weekly auto refresh 2026-11-15
   - 2026-11-08 chore(status): weekly auto refresh 2026-11-08
   - 2026-11-01 chore(status): weekly auto refresh 2026-11-01
-  - 2026-10-25 chore(status): weekly auto refresh 2026-10-25
 - 工作區：未提交改動 0 個檔；stash 0 筆；落後 GitHub 0；只在本機 0
 - 進行中任務卡：無
 - 已退役舊檔：（chatgpt-imagegen 目前無 _repo-attic 記錄）
